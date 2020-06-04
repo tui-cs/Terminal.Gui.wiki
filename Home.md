@@ -16,4 +16,6 @@ Welcome to the Terminal.Gui wiki!
 
 [ ] Run `demo.c` and ensure it has not broken (however, recognizing it's not a great sample any more).
 
+Please edit this wiki with other regression tests you think of.
+
 
