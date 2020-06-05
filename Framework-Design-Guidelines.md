@@ -55,9 +55,13 @@ Proposed Event rules for `Terminal.Gui` moving forward (STILL UP FOR DEBATE):
     - `public static Action<MouseEvent> RootMouseEvent;` 
         - Fine - Debugging API
     - `public static event EventHandler<ResizedEventArgs> Loaded`
-        - great, except `ResizedEventArgs` only includes current; best practice is to include *previous*. Not worth fixing.
+        - CHANGE TO: 
+           - `public static Action<ResizedEventArgs> Loaded`
+           - include *previous* size in `ResizedEventArgs`?
     - `public static event EventHandler<ResizedEventArgs> Resized`
-        - great, except `ResizedEventArgs` only includes current; best practice is to include *previous*. Not worth fixing.
+        - CHANGE TO: 
+           - `public static Action<ResizedEventArgs> Resized`
+           - include *previous* size in `ResizedEventArgs`?
     
 - MainLoop
     - `public void Invoke (Action action)` 
@@ -72,9 +76,10 @@ Proposed Event rules for `Terminal.Gui` moving forward (STILL UP FOR DEBATE):
     - `public event EventHandler<MouseEventEventArgs> MouseLeave;`
     - `public event EventHandler<MouseEventEventArgs> MouseClick;`
     - `public event EventHandler<KeyEventEventArgs> KeyPress;` etc...
-        - All fine.
     - `public event EventHandler<LayoutEventArgs> LayoutComplete;`
-        - Fine.
+
+    - CHANGE: 
+        - Change all of the above to `public Action<FocusEventArgs> Enter;` etc..
 
 - TopLevel 
     - `public event EventHandler Ready;`
