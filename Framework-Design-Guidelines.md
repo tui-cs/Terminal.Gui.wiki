@@ -37,7 +37,7 @@ Proposed Event rules for `Terminal.Gui` moving forward (STILL UP FOR DEBATE):
 
 ## What needs to change for the project to adhere to the guidelines above:
 
-(DRAFT - This is all incorrect!)
+**UPDATE THIS AS THESE GET FIXED**
 
 - ConsoleDriver
     - Init - Uses Action
