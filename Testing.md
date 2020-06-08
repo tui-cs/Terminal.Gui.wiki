@@ -1,3 +1,9 @@
+## Learning about Unit Testing
+
+If you are new to automated unit tests, here are some good, easy to read resources:
+
+* [MIcrosoft's .NET Unit Testing Best Practices](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices)
+
 ## Automated Unit Tests
 
 `Terminal.Gui` uses [xunit](https://xunit.net/) for automated unit tests run automatically with Github Actions.
@@ -9,9 +15,8 @@
 ### Guidelines for Adding More Tests
 
 1. Do. Please. Add lots.
-2. Structure the tests by class. Name the test classes in the form of `ClassNameTests` and the file `ClassNameTests.cs`.
-3. The test functions themselves should have descriptive names like `TestBeginEnd`.
-4. IMPORTANT: Remember `Application` is a static class (singleton). You must clean up after your tests by calling `Application.Shutdown`.
+2. Read and follow this: [MIcrosoft's .NET Unit Testing Best Practices](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices)
+3. IMPORTANT: Remember `Application` is a static class (singleton). You must clean up after your tests by calling `Application.Shutdown`.
 
 See the README.md in `UnitTests/` for details on how xunit is configured.
 
