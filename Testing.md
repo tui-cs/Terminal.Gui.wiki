@@ -1,12 +1,12 @@
-# Automated Unit Tests
+## Automated Unit Tests
 
 `Terminal.Gui` uses [xunit](https://xunit.net/) for automated unit tests run automatically with Github Actions.
 
-## Notes
+### Notes
 
 * Running tests in parallel is disabled because `Application` is a singleton. Do not change those settings.
 
-## Guidelines for Adding More Tests
+### Guidelines for Adding More Tests
 
 1. Do. Please. Add lots.
 2. Structure the tests by class. Name the test classes in the form of `ClassNameTests` and the file `ClassNameTests.cs`.
