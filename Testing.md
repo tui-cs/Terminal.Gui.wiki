@@ -5,8 +5,6 @@
 * xUnit for unit tests
 * simon-k/dotnet-code-coverage-badge@v1.0.0 for generating code coverage badge
 
-![Code Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/migueldeicaza/90ef67a684cb71db1817921a970f8d27/raw/code-coverage.json)
-
 ## Learning about Unit Testing
 
 If you are new to automated unit tests, here are some good, easy to read resources:
@@ -16,6 +14,10 @@ If you are new to automated unit tests, here are some good, easy to read resourc
 ## Automated Unit Tests
 
 `Terminal.Gui` uses [xunit](https://xunit.net/) for automated unit tests run automatically with Github Actions.
+
+Current code coverage (for the most recently release nuget package):
+
+![Code Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/migueldeicaza/90ef67a684cb71db1817921a970f8d27/raw/code-coverage.json)
 
 ### Notes
 
