@@ -3,6 +3,7 @@
 `Terminal.Gui` uses the following technologies for unit tests and for tracking code coverage.
 
 * xUnit for unit tests
+* Fine Code Coverage within VS to visualize code coverage
 * simon-k/dotnet-code-coverage-badge@v1.0.0 for generating code coverage badge
 
 ## Learning about Unit Testing
